@@ -21,7 +21,7 @@ Para que este servidor funcione en otro ordenador, se necesita:
 llamada `sgi_db`.
 3. Importar el script SQL de tablas que se encuentra en la carpeta `/sql`.
 
-## 4. Guía de Uso de la API
+## 4. Guía de Uso de la API.
 Una vez arrancado el servidor, podéis acceder a la documentación
 interactiva en:
 `http://localhost:8080/swagger-ui/index.html`
@@ -31,7 +31,7 @@ interactiva en:
 formato JSON.
 - `POST /api/incidencias`: Envía una nueva incidencia. (Requiere un
 JSON con `titulo` y `descripcion`).
-## 5. Pruebas de Rendimiento
+## 5. Pruebas de Rendimiento.
 Se han realizado pruebas de estrés con **JMeter**.
 - **Capacidad máxima detectada:** 100 usuarios concurrentes.
 - **Tiempo medio de respuesta:** 150ms.
